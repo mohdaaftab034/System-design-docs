@@ -1,4 +1,4 @@
-# 02 - Load Balancing
+# 02 - Load Balancing 
 
 ## 🔍 What is it?
 A load balancer is a traffic manager.
